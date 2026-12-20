@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "rlrpg-7d935"
-  }
+  },
+  "targets": {
+    "rlrpg-7d935": {
+      "hosting": {
+        "main": [
+          "getdopamin"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
