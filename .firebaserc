@@ -5,9 +5,6 @@
   "targets": {
     "rlrpg-7d935": {
       "hosting": {
-        "main": [
-          "getdopamin"
-        ],
         "arc-83f39": [
           "arc-83f39"
         ]
