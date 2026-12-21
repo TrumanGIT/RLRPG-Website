@@ -1,1 +1,1 @@
-© 2026 Dopamin. All rights reserved.
+© 2026 Arc. All rights reserved.
