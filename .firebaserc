@@ -7,6 +7,9 @@
       "hosting": {
         "main": [
           "getdopamin"
+        ],
+        "arc-83f39": [
+          "arc-83f39"
         ]
       }
     }
